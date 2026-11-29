@@ -1,1 +1,2 @@
-This is my first git respository
+This is my first git repository
+Aditya Kumar Sahu
